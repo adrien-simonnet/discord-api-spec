@@ -35473,6 +35473,271 @@
           "account"
         ]
       },
+      "Permissions": {
+        "type": "integer",
+        "oneOf": [
+          {
+            "const": 0,
+            "title": "CREATE_INSTANT_INVITE",
+            "description": "Allows creation of instant invites"
+          },
+          {
+            "const": 1,
+            "title": "KICK_MEMBERS",
+            "description": "Allows kicking members"
+          },
+          {
+            "const": 2,
+            "title": "BAN_MEMBERS",
+            "description": "Allows banning members"
+          },
+          {
+            "const": 3,
+            "title": "ADMINISTRATOR",
+            "description": "Allows all permissions and bypasses channel permission overwrites"
+          },
+          {
+            "const": 4,
+            "title": "MANAGE_CHANNELS",
+            "description": "Allows management and editing of channels"
+          },
+          {
+            "const": 5,
+            "title": "MANAGE_GUILD",
+            "description": "Allows management and editing of the guild"
+          },
+          {
+            "const": 6,
+            "title": "ADD_REACTIONS",
+            "description": "Allows for adding new reactions to messages. This permission does not apply to reacting with an existing reaction on a message."
+          },
+          {
+            "const": 7,
+            "title": "VIEW_AUDIT_LOG",
+            "description": "Allows for viewing of audit logs"
+          },
+          {
+            "const": 8,
+            "title": "PRIORITY_SPEAKER",
+            "description": "Allows for using priority speaker in a voice channel"
+          },
+          {
+            "const": 9,
+            "title": "STREAM",
+            "description": "Allows the user to go live"
+          },
+          {
+            "const": 10,
+            "title": "VIEW_CHANNEL",
+            "description": "Allows guild members to view a channel, which includes reading messages in text channels and joining voice channels"
+          },
+          {
+            "const": 11,
+            "title": "SEND_MESSAGES",
+            "description": "Allows for sending messages in a channel and creating threads in a forum (does not allow sending messages in threads)"
+          },
+          {
+            "const": 12,
+            "title": "SEND_TTS_MESSAGES",
+            "description": "Allows for sending of `/tts` messages"
+          },
+          {
+            "const": 13,
+            "title": "MANAGE_MESSAGES",
+            "description": "Allows for deletion of other users messages"
+          },
+          {
+            "const": 14,
+            "title": "EMBED_LINKS",
+            "description": "Links sent by users with this permission will be auto-embedded"
+          },
+          {
+            "const": 15,
+            "title": "ATTACH_FILES",
+            "description": "Allows for uploading images and files"
+          },
+          {
+            "const": 16,
+            "title": "READ_MESSAGE_HISTORY",
+            "description": "Allows for reading of message history"
+          },
+          {
+            "const": 17,
+            "title": "MENTION_EVERYONE",
+            "description": "Allows for using the `@everyone` tag to notify all users in a channel, and the `@here` tag to notify all online users in a channel"
+          },
+          {
+            "const": 18,
+            "title": "USE_EXTERNAL_EMOJIS",
+            "description": "Allows the usage of custom emojis from other servers"
+          },
+          {
+            "const": 19,
+            "title": "VIEW_GUILD_INSIGHTS",
+            "description": "Allows for viewing guild insights"
+          },
+          {
+            "const": 20,
+            "title": "CONNECT",
+            "description": "Allows for joining of a voice channel"
+          },
+          {
+            "const": 21,
+            "title": "SPEAK",
+            "description": "Allows for speaking in a voice channel"
+          },
+          {
+            "const": 22,
+            "title": "MUTE_MEMBERS",
+            "description": "Allows for muting members in a voice channel"
+          },
+          {
+            "const": 23,
+            "title": "DEAFEN_MEMBERS",
+            "description": "Allows for deafening of members in a voice channel"
+          },
+          {
+            "const": 24,
+            "title": "MOVE_MEMBERS",
+            "description": "Allows for moving of members between voice channels"
+          },
+          {
+            "const": 25,
+            "title": "USE_VAD",
+            "description": "Allows for using voice-activity-detection in a voice channel"
+          },
+          {
+            "const": 26,
+            "title": "CHANGE_NICKNAME",
+            "description": "Allows for modification of own nickname"
+          },
+          {
+            "const": 27,
+            "title": "MANAGE_NICKNAMES",
+            "description": "Allows for modification of other users nicknames"
+          },
+          {
+            "const": 28,
+            "title": "MANAGE_ROLES",
+            "description": "Allows management and editing of roles"
+          },
+          {
+            "const": 29,
+            "title": "MANAGE_WEBHOOKS",
+            "description": "Allows management and editing of webhooks"
+          },
+          {
+            "const": 30,
+            "title": "MANAGE_GUILD_EXPRESSIONS",
+            "description": "Allows for editing and deleting emojis, stickers, and soundboard sounds created by all users"
+          },
+          {
+            "const": 31,
+            "title": "USE_APPLICATION_COMMANDS",
+            "description": "Allows members to use application commands, including slash commands and context menu commands."
+          },
+          {
+            "const": 32,
+            "title": "REQUEST_TO_SPEAK",
+            "description": "Allows for requesting to speak in stage channels"
+          },
+          {
+            "const": 33,
+            "title": "MANAGE_EVENTS",
+            "description": "Allows for editing and deleting scheduled events created by all users"
+          },
+          {
+            "const": 34,
+            "title": "MANAGE_THREADS",
+            "description": "Allows for deleting and archiving threads, and viewing all private threads"
+          },
+          {
+            "const": 35,
+            "title": "CREATE_PUBLIC_THREADS",
+            "description": "Allows for creating public and announcement threads"
+          },
+          {
+            "const": 36,
+            "title": "CREATE_PRIVATE_THREADS",
+            "description": "Allows for creating private threads"
+          },
+          {
+            "const": 37,
+            "title": "USE_EXTERNAL_STICKERS",
+            "description": "Allows the usage of custom stickers from other servers"
+          },
+          {
+            "const": 38,
+            "title": "SEND_MESSAGES_IN_THREADS",
+            "description": "Allows for sending messages in threads"
+          },
+          {
+            "const": 39,
+            "title": "USE_EMBEDDED_ACTIVITIES",
+            "description": "Allows for using Activities (applications with the `EMBEDDED` flag)"
+          },
+          {
+            "const": 40,
+            "title": "MODERATE_MEMBERS",
+            "description": "Allows for timing out users to prevent them from sending or reacting to messages in chat and threads, and from speaking in voice and stage channels"
+          },
+          {
+            "const": 41,
+            "title": "VIEW_CREATOR_MONETIZATION_ANALYTICS",
+            "description": "Allows for viewing role subscription insights"
+          },
+          {
+            "const": 42,
+            "title": "USE_SOUNDBOARD",
+            "description": "Allows for using soundboard in a voice channel"
+          },
+          {
+            "const": 43,
+            "title": "CREATE_GUILD_EXPRESSIONS",
+            "description": "Allows for creating emojis, stickers, and soundboard sounds, and editing and deleting those created by the current user."
+          },
+          {
+            "const": 44,
+            "title": "CREATE_EVENTS",
+            "description": "Allows for creating scheduled events, and editing and deleting those created by the current user."
+          },
+          {
+            "const": 45,
+            "title": "USE_EXTERNAL_SOUNDS",
+            "description": "Allows the usage of custom soundboard sounds from other servers"
+          },
+          {
+            "const": 46,
+            "title": "SEND_VOICE_MESSAGES",
+            "description": "Allows sending voice messages"
+          },
+          {
+            "const": 48,
+            "title": "SET_VOICE_CHANNEL_STATUS",
+            "description": "Allows setting voice channel status"
+          },
+          {
+            "const": 49,
+            "title": "SEND_POLLS",
+            "description": "Allows sending polls"
+          },
+          {
+            "const": 50,
+            "title": "USE_EXTERNAL_APPS",
+            "description": "Allows user-installed apps to send public responses. When disabled, users will still be allowed to use their apps but the responses will be ephemeral. This only applies to apps not also installed to the server."
+          },
+          {
+            "const": 51,
+            "title": "PIN_MESSAGES",
+            "description": "Allows pinning and unpinning messages"
+          },
+          {
+            "const": 52,
+            "title": "BYPASS_SLOWMODE",
+            "description": "Allows bypassing slowmode restrictions"
+          }
+        ]
+      },
       "PinnedMessageResponse": {
         "type": "object",
         "properties": {
