@@ -36394,6 +36394,41 @@
           "components"
         ]
       },
+      "ModalSubmitInteractionData": {
+        "type": "object",
+        "properties": {
+          "custom_id": {
+            "type": "string",
+            "description": "custom_id of the modal."
+          },
+          "components": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ModalSubmitInteractionActionRowComponent"
+                },
+                {
+                  "$ref": "#/components/schemas/ModalSubmitInteractionTextDisplayComponent"
+                },
+                {
+                  "$ref": "#/components/schemas/ModalSubmitInteractionLabelComponent"
+                }
+              ]
+            },
+            "description": "Components submitted within the modal.",
+            "minItems": 1,
+            "maxItems": 5
+          },
+          "resolved": {
+            "$ref": "#/components/schemas/ResolvedObjectsResponse",
+            "description": "Resolved entities included in the modal submit interaction."
+          }
+        },
+        "required": [
+          "custom_id"
+        ]
+      },
       "ModalSubmitInteractionMetadataResponse": {
         "type": "object",
         "properties": {
